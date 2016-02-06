@@ -1,0 +1,11 @@
+Welcome to the X wiki!
+
+Current Components : 
+
+1. LiteTab
+2. RichButton
+3. Path
+4. RichInput
+
+![sample]
+[sample]: http://officediscoverybeta.azurewebsites.net/wp-content/uploads/2016/02/1.png "Sample Components"
